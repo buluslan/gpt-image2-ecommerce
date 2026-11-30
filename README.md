@@ -4,6 +4,10 @@
 
 # 🎨 E-Commerce Image Generator
 
+[![在 Socialistic 上试用电商产品图生成](https://socialistic.ai/api/embed/gpt-image2-ecommerce-532d3b?lang=zh)](https://socialistic.ai/zh/skill/gpt-image2-ecommerce-532d3b?utm_source=github&utm_medium=readme&utm_campaign=gpt-image-2-design-taste-social-leads&utm_content=badge)
+
+在浏览器里直接[在线生成电商产品图](https://socialistic.ai/zh/skill/gpt-image2-ecommerce-532d3b?utm_source=github&utm_medium=readme&utm_campaign=gpt-image-2-design-taste-social-leads&utm_content=hyperlink)（按原仓库 `SKILL.md` 的 39 个场景模板与 Campaign Style Lock 运行，无需本地配置）。
+
 **GPT-Image-2/2.5 驱动的跨境电商视觉资产生成工具——通道无关，39 个场景模板分钟级出专业产品图**
 
 **想了解更多最新AI行业动态,AI+电商/广告的行业实践方法,人与AI如何协作共生的思考,请关注公众号:【新西楼.AI】**
